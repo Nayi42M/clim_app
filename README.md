@@ -14,6 +14,16 @@ El núcleo de la solución es su **aplicación base ejecutable por terminal (`ma
 
 ---
 
+## 👩‍💻 Mi Rol y Aportaciones (Nayibeth)
+
+Proyecto desarrollado de forma integral bajo la dinámica de **Mob Programming**, participando en todo el ciclo de vida del software (arquitectura, ingesta de API AEMET, lógica de negocio, testing con `pytest` y frontend en Streamlit), asumiendo además el liderazgo en entregas del repositorio y un doble rol:
+
+* **Desarrollo Integral en Mob Programming:** Participación activa en el diseño de toda la arquitectura modular y programación colaborativa de extremo a extremo, destacando mi contribución directa en la validación estricta de datos (`validations.py`), persistencia en JSON (`store.py`), estructura de alertas (`alerts.py`) y componentes visuales dinámicos SVG en Streamlit (`app.py`).
+* **Gestión Ágil y Flujo Kanban (Scrum Master):** Diseño y administración del tablero en **Trello** (Sprints, *Definition of Done*), facilitación de *Dailies* y *Retrospectives* (`dailies.md`, `retrospectives.md`) y coordinación del flujo de ramas en Git.
+* **Documentación y Demostración de Producto:** Redacción de la documentación técnica (`README.md`) y producción del **vídeo demo funcional** de la aplicación (CLI y Streamlit).
+
+---
+
 ## 🔗 Recursos y Enlaces del Proyecto
 
 | Recurso | Enlace directo | Descripción |
